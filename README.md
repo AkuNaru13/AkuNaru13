@@ -1,6 +1,6 @@
 ## Hi 👋 I'm Akash Behera
 
-# 💫 About Me:
+# About Me:
 🔭 I’m currently working on building and enhancing projects.<br>👯 I’m looking to collaborate on open-source projects<br>🌱 I’m currently learning advanced Python programming, cloud deployment, and natural language processing.<br>💬 Ask me about building chatbots, working with APIs, and open-source contributions.
 
 
